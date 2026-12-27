@@ -1,0 +1,10 @@
+name: ara5664
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Water Safety Curator — water safety curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5664, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5664:
+    main: src/main.cr
